@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><title>مساراتي</title>
+<style>body{background:#0f172a;color:white;text-align:center;font-family:system-ui;padding:20px}button{background:#22c55e;color:white;border:none;padding:15px 30px;font-size:20px;border-radius:15px}</style>
+</head>
+<body>
+<h1>مساراتي ✨</h1>
+<p>حلمك يستاهل انك تتعب عشانه.. خطوة النهاردة هتوصلك لبكرا اللي بتحلم بيه.</p>
+<button onclick="document.getElementById('m').style.display='block';this.style.display='none'">ابدأ يا بطل 🚀</button>
+<div id="m" style="display:none">
+<h2>اختار مسارك</h2>
+<p>🩺 الطب وعلوم الحياة</p>
+<p>💻 الهندسة وعلوم الحاسب</p>
+<p>💼 الأعمال</p>
+<p>🎨 الآداب والفنون</p>
+</div>
+</body>
+</html>
